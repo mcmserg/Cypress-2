@@ -1,0 +1,17 @@
+{
+  "login": {
+    "email": "[name='email']",
+    "password": "[name='password']"
+  },
+  "admin": {
+    "gridSessionTitle": "#grid-session h2.conf-step__title",
+    "movieTitle": "h3.conf-step__movie-title",
+    "seanceMovie": ".conf-step__seances-movie",
+    "hallBlock": ".conf-step__seances-hall",
+    "hallTitle": "h3.conf-step__seances-title"
+  },
+  "booking": {
+    "seance": ".movie-seances__time",
+    "freeSeat": ".buying-scheme__chair_standart:not(.buying-scheme__chair_taken)"
+  }
+}

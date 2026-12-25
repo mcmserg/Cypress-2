@@ -1,0 +1,14 @@
+{
+  "name": "cypress_2..2",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Sergey Mikhajlov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cypress": "^16.7.0"
+  }
+}
