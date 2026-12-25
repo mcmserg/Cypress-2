@@ -1,4 +1,15 @@
 // ***********************************************************
+import "./commands";
+
+// Игнорирование известных багов самого сайта qamid.tmweb.ru
+Cypress.on("uncaught:exception", (err) => {
+  if (
+    err.message.includes("showPopup is not defined") ||
+    err.message.includes("chairChecked is not defined")
+  ) {
+    return false;
+  }
+});
 // This example support/e2e.js is processed and
 // loaded automatically before your test files.
 //
@@ -14,4 +25,4 @@
 // ***********************************************************
 
 // Import commands.js using ES2015 syntax:
-import './commands'
+//import "./commands";
