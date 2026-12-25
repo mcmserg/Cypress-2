@@ -6,7 +6,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npx cypress run --record --key a940ddf9-6e72-4dbb-b474-9caabcdf78d7"
   },
   "dependencies": {
     "cypress": "^16.7.0"
